@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 5.3 - Tata Letak Kolom Tidak Rata dengan Gambar</title>
+
+    <style>
+      
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 5px;
+            border: 1px solid #ccc;
+        }
+
+   
+        .box {
+            padding: 10px;
+            margin: 5px;
+            box-sizing: border-box;
+            float: left;
+            text-align: center;
+            color: white; 
+            font-weight: bold;
+            
+        
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+        }
+        
+      
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+        
+       
+        .top-yellow-box {
+            background-image: url('https://picsum.photos/seed/yellow/300/80'); 
+            width: calc(30% - 10px);
+            height: 80px;
+        }
+
+        .top-orange-box {
+            background-image: url('https://picsum.photos/seed/orange/700/80');
+            width: calc(70% - 10px); 
+            height: 80px;
+        }
+
+       
+        
+        .left-green-box {
+            background-image: url('https://picsum.photos/seed/green/300/300');
+            width: calc(30% - 10px);
+            height: 300px;
+            float: left;
+        }
+
+        .center-container {
+            width: 70%;
+            float: left;
+        }
+
+        
+        .center-grey-box {
+            background-image: url('https://picsum.photos/seed/grey/560/300');
+            width: calc(70% - 10px); 
+            height: 300px;
+            float: left;
+            margin: 5px;
+            color: black;
+        }
+
+       
+        .right-blue-box {
+            background-image: url('https://picsum.photos/seed/blue/240/300');
+            width: calc(30% - 10px); 
+            height: 300px;
+            float: left;
+            margin: 5px;
+            color: black;
+        }
+
+        .footer-blue-box {
+            background-image: url('https://picsum.photos/seed/darkblue/800/50');
+            width: calc(100% - 10px); 
+            height: 50px;
+            float: none;
+            margin: 5px;
+            color: white;
+           
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="box top-yellow-box">Kotak Kuning (30%)</div>
+        <div class="box top-orange-box">Kotak Oranye (70%)</div>
+        <div class="clearfix"></div>
+
+        <div class="box left-green-box">Kolom Kiri (Hijau - 30%)</div>
+
+        <div class="center-container">
+             <div class="center-grey-box box">Kolom Tengah (Abu-abu - 70%)</div>
+             <div class="right-blue-box box">Kolom Kanan (Biru Muda - 30%)</div>
+             <div class="clearfix"></div>
+        </div>
+        
+        <div class="clearfix"></div>
+
+        <div class="box footer-blue-box">Kotak Footer (Biru Tua - 100%)</div>
+    </div>
+
+</body>
+</html>
